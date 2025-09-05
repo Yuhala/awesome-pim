@@ -1,9 +1,7 @@
 # awesome-pim
-Processing-in-memory is a paradigm shift from the traditional processor-centric computing towards a memory-centric processing design, where memory modules are augmented with low-power processors, so data is processed where it resides. 
-The aim of this is to address the well-known von Neumann bottleneck due to limited memory bandwidth in processor-centric computing.
-Emphasis is made on UPMEM-PIM, the first PIM architecture to be openly commercialized.
-
-Please feel free to do a pull request with more resources.
+![tees-for-dummies](https://img.shields.io/badge/Awesome-PIM-00B2FF.svg?style=for-the-badge&logo=memory)
+>Processing-in-memory is a paradigm shift from the traditional processor-centric computing towards a memory-centric processing design, where memory modules are augmented with low-power processors, so data is processed where it resides. 
+>The aim of this is to address the well-known von Neumann bottleneck due to limited memory bandwidth in processor-centric computing.
 
 
 ## Contents
@@ -17,6 +15,7 @@ Please feel free to do a pull request with more resources.
     - [Misc](#misc)
     - [Open-source repositories](#open-source-repositories)
     - [Documentation](#documentation)
+  - [Contributing](#contributing)
 
 
 
@@ -49,6 +48,7 @@ Please feel free to do a pull request with more resources.
 - [Evaluating the Potential of In-Memory Processing to Accelerate Homomorphic Encryption](https://arxiv.org/pdf/2412.09144) | SRDS'24
 - [FHEmem: A Processing In-Memory Accelerator for Fully Homomorphic Encryption](https://arxiv.org/pdf/2311.16293)
 - [Evaluating Homomorphic Operations on a Real-World Processing-In-Memory System](https://arxiv.org/pdf/2309.06545)
+- [SecNDP: Secure Near-Data Processing with Untrusted Memory](https://eprint.iacr.org/2021/1642.pdf) | HPCA'22
   
 
 
@@ -70,3 +70,5 @@ Please feel free to do a pull request with more resources.
 
 - [UPMEM user manual](https://sdk.upmem.com/2023.2.0/)
 
+## Contributing
+Please feel free to do a pull request with more resources.
