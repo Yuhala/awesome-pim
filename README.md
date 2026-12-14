@@ -41,14 +41,18 @@
   
 ### PIM AI
 - [PIM Is All You Need: A CXL-Enabled GPU-Free System for Large Language Model Inference](https://arxiv.org/pdf/2502.07578) | ASPLOS'25
+- [Hardware Architecture and Software Stack for PIM Based on Commercial DRAM Technology : Industrial Product](https://ieeexplore.ieee.org/document/9499894) | ISCA'21
 
 
 ### PIM Security
+- [SecPIMlet: Confidential Computing for Spatio-temporally Shared Processing-in-Memory](https://www.diva-portal.org/smash/get/diva2:2100558/FULLTEXT01.pdf) | MICRO'26
+- [Memclave: Secure In-Memory Enclave for Untrusted Hosts](https://www.usenix.org/system/files/usenixsecurity26-choudhari.pdf) | Usenix Security'26
 - [Enabling Low-Cost Secure Computing on Untrusted In-Memory Architectures](https://arxiv.org/pdf/2501.17292) | Usenix Security'25
 - [Evaluating the Potential of In-Memory Processing to Accelerate Homomorphic Encryption](https://arxiv.org/pdf/2412.09144) | SRDS'24
 - [FHEmem: A Processing In-Memory Accelerator for Fully Homomorphic Encryption](https://arxiv.org/pdf/2311.16293)
 - [Evaluating Homomorphic Operations on a Real-World Processing-In-Memory System](https://arxiv.org/pdf/2309.06545)
 - [SecNDP: Secure Near-Data Processing with Untrusted Memory](https://eprint.iacr.org/2021/1642.pdf) | HPCA'22
+- [SE-PIM: In-Memory Acceleration of Data-Intensive Confidential Computing](https://kha-dinh.github.io/assets/pdf/sepim.pdf) | IEEE Transactions on Cloud Computing'22
   
 
 
@@ -62,11 +66,13 @@
 
 
 ### Open-source repositories
+- [PIMSimulator: Samsung Aquabolt HBM-PIM simulator](https://github.com/SAITPublic/PIMSimulator)
 - [Weights-As-Compute](https://github.com/adetion/Weights-As-Compute) — MoE expert paging testbed with a JEDEC-calibrated DRAM/PIM simulator and synthesizable RTL reference (MODEL_ONLY / SIMULATED / DESIGNED labels).
 - [PrIM benchmarks](https://github.com/CMU-SAFARI/prim-benchmarks)
 - [PimPam](https://github.com/tsinghua-ideal/PimPam)
 - [PIM projects UBC](https://github.com/UBC-ECE-Sasha)
 - [Weights-As-Compute](https://github.com/adetion/Weights-As-Compute) - MoE expert paging testbed with a JEDEC-calibrated DRAM/PIM cycle-and-energy simulator and a pre-registered MXFP4 bit-serial study.
+
 
 ### Documentation
 
