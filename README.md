@@ -65,6 +65,7 @@
 - [PrIM benchmarks](https://github.com/CMU-SAFARI/prim-benchmarks)
 - [PimPam](https://github.com/tsinghua-ideal/PimPam)
 - [PIM projects UBC](https://github.com/UBC-ECE-Sasha)
+- [Weights-As-Compute](https://github.com/adetion/Weights-As-Compute) - MoE expert paging testbed with a JEDEC-calibrated DRAM/PIM cycle-and-energy simulator and a pre-registered MXFP4 bit-serial study.
 
 ### Documentation
 
